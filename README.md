@@ -69,3 +69,6 @@ std::unordered_set<std::string> WHITELIST = {
 ## 📄 开源协议 (License)
 
 本项目基于 [MIT License](LICENSE) 开源。
+
+## BUG
+风扇控制功能只在某些版本的`macOS`上适用。                                                                                                           
