@@ -72,3 +72,5 @@ std::unordered_set<std::string> WHITELIST = {
 
 ## BUG
 风扇控制功能只在某些版本的`macOS`上适用。                                                                                                           
+
+出现问题请发给`dongdongyiqi@gmail.com`。
